@@ -1,0 +1,11 @@
+G:\subject\TeamTrack.API\TeamTrack.Domain\bin\Debug\net8.0\TeamTrack.Domain.deps.json
+G:\subject\TeamTrack.API\TeamTrack.Domain\bin\Debug\net8.0\TeamTrack.Domain.dll
+G:\subject\TeamTrack.API\TeamTrack.Domain\bin\Debug\net8.0\TeamTrack.Domain.pdb
+G:\subject\TeamTrack.API\TeamTrack.Domain\obj\Debug\net8.0\TeamTrack.Domain.GeneratedMSBuildEditorConfig.editorconfig
+G:\subject\TeamTrack.API\TeamTrack.Domain\obj\Debug\net8.0\TeamTrack.Domain.AssemblyInfoInputs.cache
+G:\subject\TeamTrack.API\TeamTrack.Domain\obj\Debug\net8.0\TeamTrack.Domain.AssemblyInfo.cs
+G:\subject\TeamTrack.API\TeamTrack.Domain\obj\Debug\net8.0\TeamTrack.Domain.csproj.CoreCompileInputs.cache
+G:\subject\TeamTrack.API\TeamTrack.Domain\obj\Debug\net8.0\TeamTrack.Domain.dll
+G:\subject\TeamTrack.API\TeamTrack.Domain\obj\Debug\net8.0\refint\TeamTrack.Domain.dll
+G:\subject\TeamTrack.API\TeamTrack.Domain\obj\Debug\net8.0\TeamTrack.Domain.pdb
+G:\subject\TeamTrack.API\TeamTrack.Domain\obj\Debug\net8.0\ref\TeamTrack.Domain.dll

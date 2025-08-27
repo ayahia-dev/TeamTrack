@@ -1,0 +1,629 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\subject\\TeamTrack.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|g:\\subject\\teamtrack.api\\teamtrack.infrastructure\\users\\efuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|solutionrelative:teamtrack.infrastructure\\users\\efuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|g:\\subject\\teamtrack.api\\teamtrack.infrastructure\\repository\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|solutionrelative:teamtrack.infrastructure\\repository\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|g:\\subject\\teamtrack.api\\teamtrack.infrastructure\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|solutionrelative:teamtrack.infrastructure\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\gettaskslisthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\gettaskslisthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63894610-1E58-413C-9780-1C34B720CCC2}|TeamTrack.API\\TeamTrack.API.csproj|g:\\subject\\teamtrack.api\\teamtrack.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63894610-1E58-413C-9780-1C34B720CCC2}|TeamTrack.API\\TeamTrack.API.csproj|solutionrelative:teamtrack.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|g:\\subject\\teamtrack.api\\teamtrack.infrastructure\\tasks\\eftaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|solutionrelative:teamtrack.infrastructure\\tasks\\eftaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|g:\\subject\\teamtrack.api\\teamtrack.infrastructure\\projects\\efprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|solutionrelative:teamtrack.infrastructure\\projects\\efprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\edittaskcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\edittaskcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\deletetaskcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\deletetaskcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\consoleemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\consoleemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\addtaskcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\addtaskcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\addtaskcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\addtaskcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\projects\\getprojectslisthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\projects\\getprojectslisthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\projects\\editprojecthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\projects\\editprojecthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\projects\\deleteprojecthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\projects\\deleteprojecthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\projects\\addprojectcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\projects\\addprojectcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\users\\getusersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\users\\getusersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\users\\registerusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\users\\registerusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\users\\loginusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\users\\loginusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|g:\\subject\\teamtrack.api\\teamtrack.infrastructure\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|solutionrelative:teamtrack.infrastructure\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|g:\\subject\\teamtrack.api\\teamtrack.domain\\identity\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|solutionrelative:teamtrack.domain\\identity\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|g:\\subject\\teamtrack.api\\teamtrack.domain\\users\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|solutionrelative:teamtrack.domain\\users\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|g:\\subject\\teamtrack.api\\teamtrack.domain\\tasks\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|solutionrelative:teamtrack.domain\\tasks\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|g:\\subject\\teamtrack.api\\teamtrack.infrastructure\\database\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|solutionrelative:teamtrack.infrastructure\\database\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|g:\\subject\\teamtrack.api\\teamtrack.domain\\projects\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|solutionrelative:teamtrack.domain\\projects\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\identity\\logoutcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\identity\\logoutcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\identity\\logoutcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\identity\\logoutcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63894610-1E58-413C-9780-1C34B720CCC2}|TeamTrack.API\\TeamTrack.API.csproj|g:\\subject\\teamtrack.api\\teamtrack.api\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63894610-1E58-413C-9780-1C34B720CCC2}|TeamTrack.API\\TeamTrack.API.csproj|solutionrelative:teamtrack.api\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|g:\\subject\\teamtrack.api\\teamtrack.domain\\projects\\projectstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|solutionrelative:teamtrack.domain\\projects\\projectstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\deletetaskcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\deletetaskcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|g:\\subject\\teamtrack.api\\teamtrack.domain\\tasks\\projecttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|solutionrelative:teamtrack.domain\\tasks\\projecttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\edittaskcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\edittaskcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\edittaskcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\edittaskcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\tasklistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\tasklistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|g:\\subject\\teamtrack.api\\teamtrack.application\\tasks\\gettaskslistquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0A52F6B-ACDE-44B6-A295-129105D13696}|TeamTrack.Application\\TeamTrack.Application.csproj|solutionrelative:teamtrack.application\\tasks\\gettaskslistquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|g:\\subject\\teamtrack.api\\teamtrack.domain\\tasks\\taskfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C0E9A6-AF18-49D4-87A1-041CD3CDD8DF}|TeamTrack.Domain\\TeamTrack.Domain.csproj|solutionrelative:teamtrack.domain\\tasks\\taskfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|g:\\subject\\teamtrack.api\\teamtrack.infrastructure\\migrations\\20250719212828_addprojecttaskstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9745598D-51E3-4989-9BA0-C674D2D7012F}|TeamTrack.Infrastructure\\TeamTrack.Infrastructure.csproj|solutionrelative:teamtrack.infrastructure\\migrations\\20250719212828_addprojecttaskstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetTasksListHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\GetTasksListHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\GetTasksListHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\GetTasksListHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\GetTasksListHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:29:44.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EFUserRepository.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Users\\EFUserRepository.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Infrastructure\\Users\\EFUserRepository.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Users\\EFUserRepository.cs",
+              "RelativeToolTip": "TeamTrack.Infrastructure\\Users\\EFUserRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwEQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T18:09:22.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EFTaskRepository.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Tasks\\EFTaskRepository.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Infrastructure\\Tasks\\EFTaskRepository.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Tasks\\EFTaskRepository.cs",
+              "RelativeToolTip": "TeamTrack.Infrastructure\\Tasks\\EFTaskRepository.cs",
+              "ViewState": "AgIAAFEAAADg1pflc8ojwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T21:40:19.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.API\\Program.cs",
+              "RelativeDocumentMoniker": "TeamTrack.API\\Program.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.API\\Program.cs",
+              "RelativeToolTip": "TeamTrack.API\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAawCAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T21:40:59.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Repository\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Infrastructure\\Repository\\GenericRepository.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Repository\\GenericRepository.cs",
+              "RelativeToolTip": "TeamTrack.Infrastructure\\Repository\\GenericRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAuwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T14:12:37.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Repository\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Infrastructure\\Repository\\IGenericRepository.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Repository\\IGenericRepository.cs",
+              "RelativeToolTip": "TeamTrack.Infrastructure\\Repository\\IGenericRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADgvwsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T14:11:37.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EFProjectRepository.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Projects\\EFProjectRepository.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Infrastructure\\Projects\\EFProjectRepository.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Projects\\EFProjectRepository.cs",
+              "RelativeToolTip": "TeamTrack.Infrastructure\\Projects\\EFProjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:38:40.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\IEmailService.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\IEmailService.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\IEmailService.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T18:05:07.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditTaskCommandHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\EditTaskCommandHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\EditTaskCommandHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\EditTaskCommandHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\EditTaskCommandHandler.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T13:44:23.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteTaskCommandHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\DeleteTaskCommandHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\DeleteTaskCommandHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\DeleteTaskCommandHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\DeleteTaskCommandHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAApwDsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T17:38:47.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConsoleEmailService.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\ConsoleEmailService.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\ConsoleEmailService.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\ConsoleEmailService.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\ConsoleEmailService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T18:18:40.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddTaskCommandHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\AddTaskCommandHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\AddTaskCommandHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\AddTaskCommandHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\AddTaskCommandHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwCMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T21:38:17.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddTaskCommand.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\AddTaskCommand.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\AddTaskCommand.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\AddTaskCommand.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\AddTaskCommand.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAASwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T21:37:47.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetProjectsListHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Projects\\GetProjectsListHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Projects\\GetProjectsListHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Projects\\GetProjectsListHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Projects\\GetProjectsListHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwDEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:58:15.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeleteProjectHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Projects\\DeleteProjectHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Projects\\DeleteProjectHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Projects\\DeleteProjectHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Projects\\DeleteProjectHandler.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:46:29.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddProjectCommandHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Projects\\AddProjectCommandHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Projects\\AddProjectCommandHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Projects\\AddProjectCommandHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Projects\\AddProjectCommandHandler.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:44:54.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetUsersQueryHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Users\\GetUsersQueryHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Users\\GetUsersQueryHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Users\\GetUsersQueryHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Users\\GetUsersQueryHandler.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:43:16.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegisterUserCommandHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Users\\RegisterUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Users\\RegisterUserCommandHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Users\\RegisterUserCommandHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Users\\RegisterUserCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAApwAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:37:15.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditProjectHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Projects\\EditProjectHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Projects\\EditProjectHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Projects\\EditProjectHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Projects\\EditProjectHandler.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T11:30:26.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginUserCommandHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Users\\LoginUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Users\\LoginUserCommandHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Users\\LoginUserCommandHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Users\\LoginUserCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:36:05.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Repository\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Infrastructure\\Repository\\UnitOfWork.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Repository\\UnitOfWork.cs",
+              "RelativeToolTip": "TeamTrack.Infrastructure\\Repository\\UnitOfWork.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:05:46.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Identity\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Domain\\Identity\\IUnitOfWork.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Identity\\IUnitOfWork.cs",
+              "RelativeToolTip": "TeamTrack.Domain\\Identity\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAASwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:04:58.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Users\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Domain\\Users\\IUserRepository.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Users\\IUserRepository.cs",
+              "RelativeToolTip": "TeamTrack.Domain\\Users\\IUserRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAASwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T18:07:26.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Database\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Infrastructure\\Database\\AppDbContext.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Database\\AppDbContext.cs",
+              "RelativeToolTip": "TeamTrack.Infrastructure\\Database\\AppDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwCcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T20:34:51.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Tasks\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Domain\\Tasks\\ITaskRepository.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Tasks\\ITaskRepository.cs",
+              "RelativeToolTip": "TeamTrack.Domain\\Tasks\\ITaskRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T21:39:15.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Project.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Projects\\Project.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Domain\\Projects\\Project.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Projects\\Project.cs",
+              "RelativeToolTip": "TeamTrack.Domain\\Projects\\Project.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwEoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T20:36:57.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LogoutCommand.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Identity\\LogoutCommand.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Identity\\LogoutCommand.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Identity\\LogoutCommand.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Identity\\LogoutCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:42:59.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LogoutCommandHandler.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Identity\\LogoutCommandHandler.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Identity\\LogoutCommandHandler.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Identity\\LogoutCommandHandler.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Identity\\LogoutCommandHandler.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAhwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:43:02.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DeleteTaskCommand.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\DeleteTaskCommand.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\DeleteTaskCommand.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\DeleteTaskCommand.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\DeleteTaskCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T17:38:07.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProjectStatus.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Projects\\ProjectStatus.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Domain\\Projects\\ProjectStatus.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Projects\\ProjectStatus.cs",
+              "RelativeToolTip": "TeamTrack.Domain\\Projects\\ProjectStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T12:36:29.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.API\\Controllers\\ProjectController.cs",
+              "RelativeDocumentMoniker": "TeamTrack.API\\Controllers\\ProjectController.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.API\\Controllers\\ProjectController.cs",
+              "RelativeToolTip": "TeamTrack.API\\Controllers\\ProjectController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T12:42:32.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ProjectTask.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Tasks\\ProjectTask.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Domain\\Tasks\\ProjectTask.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Tasks\\ProjectTask.cs",
+              "RelativeToolTip": "TeamTrack.Domain\\Tasks\\ProjectTask.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAwFkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T20:06:14.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EditTaskCommandValidator.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\EditTaskCommandValidator.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\EditTaskCommandValidator.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\EditTaskCommandValidator.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\EditTaskCommandValidator.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA8wAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T13:42:06.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EditTaskCommand.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\EditTaskCommand.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\EditTaskCommand.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\EditTaskCommand.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\EditTaskCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T13:37:38.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GetTasksListQuery.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\GetTasksListQuery.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\GetTasksListQuery.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\GetTasksListQuery.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\GetTasksListQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:29:10.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TaskListDto.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\TaskListDto.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Application\\Tasks\\TaskListDto.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Application\\Tasks\\TaskListDto.cs",
+              "RelativeToolTip": "TeamTrack.Application\\Tasks\\TaskListDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAASwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:28:13.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TaskFilter.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Tasks\\TaskFilter.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Domain\\Tasks\\TaskFilter.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Domain\\Tasks\\TaskFilter.cs",
+              "RelativeToolTip": "TeamTrack.Domain\\Tasks\\TaskFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T22:24:07.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20250719212828_AddProjectTasksTable.cs",
+              "DocumentMoniker": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Migrations\\20250719212828_AddProjectTasksTable.cs",
+              "RelativeDocumentMoniker": "TeamTrack.Infrastructure\\Migrations\\20250719212828_AddProjectTasksTable.cs",
+              "ToolTip": "G:\\subject\\TeamTrack.API\\TeamTrack.Infrastructure\\Migrations\\20250719212828_AddProjectTasksTable.cs",
+              "RelativeToolTip": "TeamTrack.Infrastructure\\Migrations\\20250719212828_AddProjectTasksTable.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T21:28:29.179Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

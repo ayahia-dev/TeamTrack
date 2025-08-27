@@ -1,0 +1,15 @@
+G:\subject\TeamTrack.API\TeamTrack.Application\bin\Debug\net8.0\TeamTrack.Application.deps.json
+G:\subject\TeamTrack.API\TeamTrack.Application\bin\Debug\net8.0\TeamTrack.Application.dll
+G:\subject\TeamTrack.API\TeamTrack.Application\bin\Debug\net8.0\TeamTrack.Application.pdb
+G:\subject\TeamTrack.API\TeamTrack.Application\bin\Debug\net8.0\TeamTrack.Domain.dll
+G:\subject\TeamTrack.API\TeamTrack.Application\bin\Debug\net8.0\TeamTrack.Domain.pdb
+G:\subject\TeamTrack.API\TeamTrack.Application\obj\Debug\net8.0\TeamTrack.Application.csproj.AssemblyReference.cache
+G:\subject\TeamTrack.API\TeamTrack.Application\obj\Debug\net8.0\TeamTrack.Application.GeneratedMSBuildEditorConfig.editorconfig
+G:\subject\TeamTrack.API\TeamTrack.Application\obj\Debug\net8.0\TeamTrack.Application.AssemblyInfoInputs.cache
+G:\subject\TeamTrack.API\TeamTrack.Application\obj\Debug\net8.0\TeamTrack.Application.AssemblyInfo.cs
+G:\subject\TeamTrack.API\TeamTrack.Application\obj\Debug\net8.0\TeamTrack.Application.csproj.CoreCompileInputs.cache
+G:\subject\TeamTrack.API\TeamTrack.Application\obj\Debug\net8.0\TeamTrac.0725AB0D.Up2Date
+G:\subject\TeamTrack.API\TeamTrack.Application\obj\Debug\net8.0\TeamTrack.Application.dll
+G:\subject\TeamTrack.API\TeamTrack.Application\obj\Debug\net8.0\refint\TeamTrack.Application.dll
+G:\subject\TeamTrack.API\TeamTrack.Application\obj\Debug\net8.0\TeamTrack.Application.pdb
+G:\subject\TeamTrack.API\TeamTrack.Application\obj\Debug\net8.0\ref\TeamTrack.Application.dll
